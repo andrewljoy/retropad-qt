@@ -1,0 +1,24 @@
+# Build
+build/
+*.o
+*.so
+*.a
+Makefile*
+*.cmake
+
+# Qt
+*.moc
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.qrc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
